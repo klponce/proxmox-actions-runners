@@ -12,13 +12,13 @@
 
 variable "runner_version" {
   type        = string
-  default     = "2.338.2"
+  default     = "2.339.0"
   description = "actions/runner release to install. Update together with runner_sha256, within 30 days of a release."
 }
 
 variable "runner_sha256" {
   type        = string
-  default     = "baebf204307bac6193480852732f0aba2ae97b6c5597c244f4d5558390147c40"
+  default     = "f0838d46be1acab720e7d01fdb60ff7b3b5b6c763c3de9d045aadfcbbb4a1599"
   description = "SHA-256 of actions-runner-linux-x64-<runner_version>.tar.gz."
 }
 
